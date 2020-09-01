@@ -15,14 +15,13 @@ This is primarily for generating hashes at the server to interact with **PayU** 
 Installation
 -------------
 ```
-$composer require payu-sdk
+$composer require payusdk/payu
 ```
 ----------
 **Usage**
 You need to set up your key and salt values, you can find in your dashboard.
 
-    import payu_sdk
-    include payu_sdk
+    use payu\PayUClient;
     $obj = new PayUClient("<key>","<salt>");
     
 
