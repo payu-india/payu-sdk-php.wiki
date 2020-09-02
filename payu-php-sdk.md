@@ -12,10 +12,16 @@ PHP server side sdk to interact with **PayU**.
 This is primarily for generating hashes at the server to interact with **PayU** for making transaction.
 
 ----------
-Installation
+Installation through package manager
 -------------
 ```
 $composer require payusdk/payu
+```
+----------
+Installation Manually
+-------------
+```
+download zip from releases, unzip and just drag & drop payu folder at your end.
 ```
 ----------
 **Usage**
