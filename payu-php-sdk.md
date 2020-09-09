@@ -27,7 +27,11 @@ download zip from releases, unzip and just drag & drop payu folder at your end.
 **Usage**
 You need to set up your key and salt values, you can find in your dashboard.
 
+    include "payu/PayUClient.php";
     use payu\PayUClient;
+
+Now, simply create an object of PayU Client : 
+
     $obj = new PayUClient("<key>","<salt>");
     
 
